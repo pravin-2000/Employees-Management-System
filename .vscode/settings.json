@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Admin\\Downloads\\mysql-connector-j-9.6.0\\mysql-connector-j-9.6.0.jar",
+        "c:\\Users\\Admin\\Downloads\\jcalendar-1.4.jar",
+        "c:\\Users\\Admin\\Downloads\\rs2xml.jar"
+    ]
+}
